@@ -46,3 +46,6 @@ def read_root():
 def chat_endpoint(req: ChatRequest):
     reply, action = manejar_comando(req.message)
     return ChatResponse(reply=reply, action=action)
+
+
+# TODO: probar microfono mañana
